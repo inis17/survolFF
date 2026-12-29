@@ -1,7 +1,12 @@
 {
   "addons": {
     "fat3d@survol.com": {
-      "updates": []
+      "updates": [
+        {
+          "version": "1.4.1",
+          "update_link": "https://github.com/inis17/survolFF/releases/download/v1.4.1/survolff-1.4.1.xpi"
+        }
+      ]
     }
   }
 }
